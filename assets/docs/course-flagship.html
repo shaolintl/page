@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>AI Agents for Regulated Teams — Course Description</title>
+<title>AI Agents for Regulated Teams: Course Description</title>
 <style>
   @page { size: A4; margin: 18mm 20mm 18mm 20mm; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -63,14 +63,14 @@
 </div>
 
 <div class="intro">
-  The state of the art in AI has moved beyond prompt engineering. The frontier is pipelines: multi-step programs where each step is a prompt or a tool call, each executed on the output of the previous step. Pipelines produce reliable, traceable, AI Act-compliant results — but they normally require skilled engineers to build. This course changes that. Using a standard chatbot — Copilot, Mistral, or Claude — participants build a sophisticated verification-first pipeline during the session, adapted to their own workflows. They leave with something deployable the same day.
+  The state of the art in AI has moved beyond prompt engineering. The frontier is pipelines: multi-step programs where each step is a prompt or a tool call, each executed on the output of the previous step. Pipelines produce better results than standalone prompts, but not necessarily reliable or traceable ones. I teach a verification-first approach to pipelines, based on 25 years of experience in both software verification and AI, which is what makes them reliable, traceable, and AI Act-compliant. And while pipelines normally require skilled engineers to build, this course changes that. Using a standard chatbot (Copilot, Mistral, or Claude), participants build a sophisticated verification-first pipeline during the session, adapted to their own workflows. They leave with something deployable the same day.
 </div>
 
-<div class="section-label">The four pillars — each satisfies one EU AI Act obligation; all share the transparency requirement</div>
+<div class="section-label">The four pillars: each satisfies one EU AI Act obligation; all share the transparency requirement</div>
 <div class="box">
   <div class="step-row"><div class="step-num" style="background:#1f5fa6;">1</div><div class="step-text"><strong>Prompt Engineering.</strong> How to communicate with AI systems to get consistent, usable, and safe outputs. Understanding where AI is reliable and where human judgement is required. This pillar satisfies the AI literacy obligation under Article 4 of the EU AI Act, already in force since February 2025.</div></div>
-  <div class="step-row"><div class="step-num" style="background:#b45309;">2</div><div class="step-text"><strong>Data Analysis.</strong> How to interpret, question, and supervise what an AI system does with data. Participants learn to read AI outputs critically, identify errors, and build workflows where a human reviews and approves before anything is acted on — satisfying the human oversight requirement.</div></div>
-  <div class="step-row"><div class="step-num" style="background:#1e6e3e;">3</div><div class="step-text"><strong>RAG (Retrieval-Augmented Generation).</strong> How to force an AI agent to ground every output in a source document — retrieving before generating. Every conclusion cites the document, section, and page it drew from. The full retrieval chain is logged and auditable, satisfying the traceability requirement.</div></div>
+  <div class="step-row"><div class="step-num" style="background:#b45309;">2</div><div class="step-text"><strong>Data Analysis.</strong> How to interpret, question, and supervise what an AI system does with data. Participants learn to read AI outputs critically, identify errors, and build workflows where a human reviews and approves before anything is acted on: satisfying the human oversight requirement.</div></div>
+  <div class="step-row"><div class="step-num" style="background:#1e6e3e;">3</div><div class="step-text"><strong>RAG (Retrieval-Augmented Generation).</strong> How to force an AI agent to ground every output in a source document: retrieving before generating. Every conclusion cites the document, section, and page it drew from. The full retrieval chain is logged and auditable, satisfying the traceability requirement.</div></div>
   <div class="step-row"><div class="step-num" style="background:#6d28d9;">4</div><div class="step-text"><strong>Agents.</strong> How to build autonomous multi-step AI systems. Participants build an agent that logs each action, exposes its reasoning, and produces outputs a regulator, auditor, or decision-maker can read and verify. High-risk obligations due December 2027<a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;font-size:0.75em;vertical-align:super;">*</a>.</div></div>
 </div>
 
@@ -93,10 +93,10 @@
   .ex-label { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; color: #94a3b8; margin-right: 6px; }
 </style>
 <div class="tabs">
-  <button class="tab-btn active-fin" onclick="showTab('fin', this)">Finance — AML</button>
-  <button class="tab-btn" onclick="showTab('law', this)">Law — Document review</button>
-  <button class="tab-btn" onclick="showTab('fund', this)">Funds — Regulatory reporting</button>
-  <button class="tab-btn" onclick="showTab('con', this)">Consulting — Due diligence</button>
+  <button class="tab-btn active-fin" onclick="showTab('fin', this)">Finance: AML</button>
+  <button class="tab-btn" onclick="showTab('law', this)">Law: Document review</button>
+  <button class="tab-btn" onclick="showTab('fund', this)">Funds: Regulatory reporting</button>
+  <button class="tab-btn" onclick="showTab('con', this)">Consulting: Due diligence</button>
 </div>
 <div id="tab-fin" class="tab-panel fin active">
   <strong>AML transaction monitoring alert</strong><br><br>
@@ -113,7 +113,7 @@
   <div class="ex-step"><span class="ex-label">Output</span>Cited review memo, full chain of evidence. Designed for lawyers, paralegals, and legal ops teams.</div>
 </div>
 <div id="tab-fund" class="tab-panel fund">
-  <strong>CSSF sub-fund notification survey — pre-filling from prospectus</strong><br><br>
+  <strong>CSSF sub-fund notification survey: pre-filling from prospectus</strong><br><br>
   <div class="ex-step"><span class="ex-label">Input</span>A fund prospectus (PDF) for a new sub-fund requiring CSSF approval, and the CSSF sub-fund survey Excel form with required fields covering general information, investment policy, portfolio managers, and targeted investors.</div>
   <div class="ex-step"><span class="ex-label">Agent</span>Reads the prospectus, extracts the data required for each survey field (fund name, governing law, SFDR classification, investment policy type, base currency, NAV frequency, portfolio manager details, etc.), and pre-fills the form with every field cited to the exact prospectus section it was drawn from.</div>
   <div class="ex-step"><span class="ex-label">Checkpoint</span>Fund administrator or legal counsel reviews each pre-filled field and its citation before submitting the form to the CSSF.</div>

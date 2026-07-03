@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Tomer Libal | AI for the Public Sector</title>
+  <meta name="description" content="AI training and transition management for public sector organisations. Reliable, documented, explainable AI outputs.">
+  <link href="assets/img/favicon.png" rel="icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700|Raleway:300,400,500,600,700,800|Poppins:300,400,500,600,700" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <style>
+    body { font-family: "Open Sans", sans-serif; color: #272829; }
+    h1,h2,h3,h4,h5,h6 { font-family: "Raleway", sans-serif; }
+    #main { padding-top: 0; }
+
+    .page-top { background: #f4f7fa; padding: 90px 0 40px; border-bottom: 1px solid #dde3ea; }
+    .back-link { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: #149ddd; text-decoration: none; margin-bottom: 18px; }
+    .back-link:hover { color: #0a7db5; }
+    .page-top h2 { font-size: 34px; font-weight: 800; color: #0f2c40; margin-bottom: 8px; line-height: 1.2; }
+    .page-top .lead { font-size: 15px; color: #5a6570; max-width: 580px; line-height: 1.65; margin-bottom: 0; }
+
+    .sec { padding: 56px 0; }
+    .sec.bg-light { background: #f8fafc; }
+    .sec-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.2px; color: #94a3b8; margin-bottom: 6px; }
+    .sec-h { font-size: 24px; font-weight: 800; color: #0f2c40; margin-bottom: 8px; }
+    .sec-sub { font-size: 14px; color: #5a6570; line-height: 1.65; max-width: 600px; margin-bottom: 32px; }
+
+    .ex-steps { display: flex; flex-direction: column; gap: 10px; }
+    .ex-step { display: flex; gap: 16px; align-items: flex-start; padding: 16px 20px; border-radius: 10px; border: 1px solid #e2e8f0; background: #f8fafc; }
+    .ex-step.agent { background: #eef6fb; border-color: #b6ddf2; }
+    .ex-step.checkpoint { background: #fef8f0; border-color: #f4d8a0; }
+    .ex-step.output { background: #eaf6ee; border-color: #86efac; }
+    .ex-num { flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: #0f2c40; color: #fff; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+    .ex-step.agent .ex-num { background: #149ddd; }
+    .ex-step.checkpoint .ex-num { background: #b45309; }
+    .ex-step.output .ex-num { background: #1e7e45; }
+    .ex-lbl { font-size: 9.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: #94a3b8; margin-bottom: 4px; }
+    .ex-step.agent .ex-lbl { color: #149ddd; }
+    .ex-step.checkpoint .ex-lbl { color: #b45309; }
+    .ex-step.output .ex-lbl { color: #1e7e45; }
+    .ex-text { font-size: 13.5px; color: #334155; line-height: 1.6; }
+    .ex-title { font-size: 17px; font-weight: 700; color: #0f2c40; margin-bottom: 20px; }
+
+    .offer-card { border-radius: 12px; padding: 26px 26px; height: 100%; }
+    .offer-card.training { background: #eef6fb; border: 1.5px solid #b6ddf2; }
+    .offer-card.transition { background: #fef8f0; border: 1.5px solid #f4d8a0; }
+    .offer-tag { font-size: 9.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; padding: 3px 11px; border-radius: 20px; display: inline-block; margin-bottom: 14px; }
+    .offer-card.training .offer-tag { background: #149ddd; color: #fff; }
+    .offer-card.transition .offer-tag { background: #b45309; color: #fff; }
+    .offer-card h4 { font-size: 17px; font-weight: 700; color: #0f2c40; margin-bottom: 10px; }
+    .offer-card p { font-size: 13px; color: #475569; line-height: 1.65; margin-bottom: 14px; }
+    .offer-card ul { list-style: none; padding: 0; margin: 0; }
+    .offer-card ul li { font-size: 12.5px; color: #334155; padding: 3px 0 3px 18px; position: relative; line-height: 1.5; }
+    .offer-card ul li::before { content: "✓"; position: absolute; left: 0; color: #1e7e45; font-weight: 700; }
+    .course-row { display: flex; flex-direction: column; gap: 0; margin-top: 4px; }
+    .course-item { padding: 11px 0; border-bottom: 1px solid #c8dff0; }
+    .course-name { font-size: 12.5px; font-weight: 700; color: #0f2c40; margin-bottom: 3px; }
+    .course-dur { font-size: 10.5px; font-weight: 600; color: #149ddd; margin-left: 6px; }
+    .course-desc { font-size: 12px; color: #5a6570; line-height: 1.5; }
+
+    .cta-sec { background: #0f2c40; padding: 60px 0; text-align: center; }
+    .cta-sec h3 { font-size: 26px; font-weight: 800; color: #fff; margin-bottom: 10px; }
+    .cta-sec p { font-size: 14px; color: rgba(255,255,255,0.65); margin-bottom: 28px; max-width: 480px; margin-left: auto; margin-right: auto; line-height: 1.6; }
+    .btn-cta { display: inline-block; padding: 13px 36px; background: #149ddd; color: #fff; border-radius: 50px; font-size: 14px; font-weight: 700; text-decoration: none; transition: .2s; }
+    .btn-cta:hover { background: #0a7db5; color: #fff; }
+
+    .cred-val { font-family: "Raleway", sans-serif; font-size: 22px; font-weight: 800; color: #0f2c40; }
+    .cred-lbl { font-size: 11px; color: #64748b; margin-top: 2px; line-height: 1.4; }
+
+    @media (max-width: 768px) {
+      .page-top h2 { font-size: 26px; }
+      .offer-card { margin-bottom: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <i class="bi bi-list mobile-nav-toggle d-lg-none"></i>
+
+  <header id="header" class="d-flex flex-column justify-content-center">
+    <nav id="navbar" class="navbar nav-menu" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html"><i class="bx bx-home"></i> <span>Home</span></a></li>
+        <li><a href="#example" class="nav-link scrollto"><i class="bx bx-bulb"></i> <span>Example</span></a></li>
+        <li><a href="#courses" class="nav-link scrollto"><i class="bx bx-book-open"></i> <span>Courses</span></a></li>
+        <li><a href="#offers" class="nav-link scrollto"><i class="bx bx-layer"></i> <span>Offers</span></a></li>
+        <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
+        <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <div class="page-top">
+      <div class="container">
+        <a href="index.html" class="back-link"><i class="bi bi-arrow-left"></i> All visitors</a>
+        <h2>AI for the public sector</h2>
+        <p class="lead">Public organisations face a specific challenge: AI must be not only useful but publicly accountable. Every output needs to be documented, traceable, and explainable to citizens, auditors, and oversight bodies. I help teams get there.</p>
+      </div>
+    </div>
+
+    <!-- EXAMPLE -->
+    <section id="example" class="sec">
+      <div class="container">
+        <div class="sec-label">In action</div>
+        <div class="sec-h">What this looks like for your team</div>
+        <p class="sec-sub">A benefits eligibility case: one of the most common and consequential decisions in the public sector, where AI can do the regulatory analysis and a human makes the call.</p>
+
+        <div class="ex-title">Missed prenatal appointment: benefit eligibility review</div>
+        <div class="ex-steps">
+          <div class="ex-step">
+            <div class="ex-num">1</div>
+            <div>
+              <div class="ex-lbl">Input</div>
+              <div class="ex-text">A citizen file: a pregnant woman has missed a required prenatal medical appointment. A case review is triggered to determine whether she loses the associated benefit under the applicable regulation.</div>
+            </div>
+          </div>
+          <div class="ex-step agent">
+            <div class="ex-num">2</div>
+            <div>
+              <div class="ex-lbl">Agent</div>
+              <div class="ex-text">Retrieves the applicable regulation, reads the citizen file, identifies whether the absence qualifies as justified under the relevant criteria, and drafts a cited recommendation with every finding linked to the specific article and condition it relies on.</div>
+            </div>
+          </div>
+          <div class="ex-step checkpoint">
+            <div class="ex-num">3</div>
+            <div>
+              <div class="ex-lbl">Human checkpoint</div>
+              <div class="ex-text">The case officer reviews the recommendation and all cited articles before any benefit decision is made or communicated to the citizen. The officer's decision is the official act. The AI produces the analysis.</div>
+            </div>
+          </div>
+          <div class="ex-step output">
+            <div class="ex-num">4</div>
+            <div>
+              <div class="ex-lbl">Output</div>
+              <div class="ex-text">A documented case recommendation with full audit trail. Every finding is traceable to its regulatory source. The decision is defensible to the citizen, an appeals body, or an external auditor.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses" class="sec bg-light">
+      <div class="container">
+        <div class="sec-label">Training programmes</div>
+        <div class="sec-h">Three courses, one method</div>
+        <p class="sec-sub">All courses use nothing more than a standard chatbot. All include a certificate of completion and cover regulatory AI literacy obligations.</p>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-12">
+            <div style="background:#fff;border:1.5px solid #e2e8f0;border-top:4px solid #149ddd;border-radius:12px;padding:26px;height:100%;">
+              <div style="font-size:9.5px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#149ddd;margin-bottom:12px;">Flagship course</div>
+              <h4 style="font-size:17px;font-weight:700;color:#0f2c40;margin-bottom:6px;">Build it yourself</h4>
+              <div style="font-size:11px;color:#94a3b8;margin-bottom:14px;">5 hours instructor-led &middot; 4 hours self-study</div>
+              <p style="font-size:13px;color:#475569;line-height:1.65;margin-bottom:14px;">Participants work through the full four-pillar method on a public sector workflow they will recognise. By the end, each participant has built a working, auditable AI agent and leaves with it deployed. Certificate issued per participant.</p>
+              <ul style="list-style:none;padding:0;margin:0;">
+                <li style="font-size:12.5px;color:#334155;padding:3px 0 3px 18px;position:relative;"><span style="position:absolute;left:0;color:#1e7e45;font-weight:700;">✓</span> Adapted to public sector processes and accountability requirements</li>
+                <li style="font-size:12.5px;color:#334155;padding:3px 0 3px 18px;position:relative;"><span style="position:absolute;left:0;color:#1e7e45;font-weight:700;">✓</span> Simulated data, no citizen data used</li>
+                <li style="font-size:12.5px;color:#334155;padding:3px 0 3px 18px;position:relative;"><span style="position:absolute;left:0;color:#1e7e45;font-weight:700;">✓</span> No prior AI experience required</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-12">
+            <div style="background:#fff;border:1.5px solid #e2e8f0;border-top:4px solid #b45309;border-radius:12px;padding:26px;height:100%;">
+              <div style="font-size:9.5px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#b45309;margin-bottom:12px;">Workshop</div>
+              <h4 style="font-size:17px;font-weight:700;color:#0f2c40;margin-bottom:6px;">Build your own problem</h4>
+              <div style="font-size:11px;color:#94a3b8;margin-bottom:14px;">3 hours face-to-face</div>
+              <p style="font-size:13px;color:#475569;line-height:1.65;margin-bottom:14px;">Each participant brings a real administrative task from their own work. The session is a supervised build: they identify the workflow, apply the four-pillar method, build the agent, and demonstrate it to the group.</p>
+              <ul style="list-style:none;padding:0;margin:0;">
+                <li style="font-size:12.5px;color:#334155;padding:3px 0 3px 18px;position:relative;"><span style="position:absolute;left:0;color:#1e7e45;font-weight:700;">✓</span> Works on the participant's own real process</li>
+                <li style="font-size:12.5px;color:#334155;padding:3px 0 3px 18px;position:relative;"><span style="position:absolute;left:0;color:#1e7e45;font-weight:700;">✓</span> Any workflow, any department</li>
+                <li style="font-size:12.5px;color:#334155;padding:3px 0 3px 18px;position:relative;"><span style="position:absolute;left:0;color:#1e7e45;font-weight:700;">✓</span> Recommended as a follow-on to the flagship course</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-12">
+            <div style="background:#fff;border:1.5px solid #e2e8f0;border-top:4px solid #1e7e45;border-radius:12px;padding:26px;height:100%;">
+              <div style="font-size:9.5px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#1e7e45;margin-bottom:12px;">AI for managers</div>
+              <h4 style="font-size:17px;font-weight:700;color:#0f2c40;margin-bottom:6px;">Understand without building</h4>
+              <div style="font-size:11px;color:#94a3b8;margin-bottom:14px;">5 hours face-to-face</div>
+              <p style="font-size:13px;color:#475569;line-height:1.65;margin-bottom:14px;">For heads of department, directors, and senior decision-makers. Covers what each type of AI tool can and cannot do, what to commission, what to scrutinise, and how to maintain public accountability and auditability.</p>
+              <ul style="list-style:none;padding:0;margin:0;">
+                <li style="font-size:12.5px;color:#334155;padding:3px 0 3px 18px;position:relative;"><span style="position:absolute;left:0;color:#1e7e45;font-weight:700;">✓</span> Designed for decision-makers, not builders</li>
+                <li style="font-size:12.5px;color:#334155;padding:3px 0 3px 18px;position:relative;"><span style="position:absolute;left:0;color:#1e7e45;font-weight:700;">✓</span> Covers governance, oversight, and public accountability</li>
+                <li style="font-size:12.5px;color:#334155;padding:3px 0 3px 18px;position:relative;"><span style="position:absolute;left:0;color:#1e7e45;font-weight:700;">✓</span> Certificate of completion included</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFFERS -->
+    <section id="offers" class="sec bg-light">
+      <div class="container">
+        <div class="sec-label">How I can help</div>
+        <div class="sec-h">Two ways to work together</div>
+        <p class="sec-sub">Training gives your teams the skills to build and supervise AI tools themselves. The transition engagement goes further: I come in, build it with your team, and leave them running it independently.</p>
+        <div class="row g-4">
+          <div class="col-lg-6 col-md-12">
+            <div class="offer-card training">
+              <span class="offer-tag">Training</span>
+              <h4>Your team builds it themselves</h4>
+              <p>Three courses available: a flagship where participants build the public sector example shown above, a workshop where they build a tool for their own daily process, and a management course for decision-makers who need to understand AI without building it. See the courses section above for full details.</p>
+              <ul>
+                <li>All courses use a standard chatbot, no engineering required</li>
+                <li>Certificate of completion per participant</li>
+                <li>Covers regulatory AI literacy obligations</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-6 col-md-12">
+            <div class="offer-card transition">
+              <span class="offer-tag">Transition</span>
+              <h4>I come in and build it with you</h4>
+              <p>A defined engagement where I embed with your team, identify the workflows where AI can have the most impact, build and deploy the tools alongside your people, and leave them fully autonomous.</p>
+              <ul>
+                <li>Scoped to a defined period and set of workflows</li>
+                <li>Built with your team, not for them</li>
+                <li>All outputs documented and explainable</li>
+                <li>Governance and oversight built in from the start</li>
+                <li>Starts with a free one-hour scoping call</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="sec">
+      <div class="container">
+        <div class="sec-label">Credentials</div>
+        <div class="sec-h">Why this works</div>
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <p style="font-size:14px;color:#475569;line-height:1.75;margin-bottom:16px;">I bring 25 years of experience in software verification and AI, including work with CEA France on formally verified operating systems for high-stakes environments. The same rigour that makes software safe is what makes AI outputs trustworthy and accountable.</p>
+            <p style="font-size:14px;color:#475569;line-height:1.75;margin-bottom:0;">I have delivered AI training at the House of Training and Digital Learning Hub in Luxembourg, and held academic positions at the American University of Paris, University of Luxembourg, and École Polytechnique.</p>
+          </div>
+          <div class="col-lg-5">
+            <div class="row g-3">
+              <div class="col-6">
+                <div style="background:#f4f7fa;border-radius:10px;padding:18px;text-align:center;">
+                  <div class="cred-val">9.13/10</div>
+                  <div class="cred-lbl">learner satisfaction across 50+ courses</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div style="background:#f4f7fa;border-radius:10px;padding:18px;text-align:center;">
+                  <div class="cred-val">25 yrs</div>
+                  <div class="cred-lbl">in software verification and AI</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="cta-sec">
+      <div class="container">
+        <h3>Start with a free one-hour conversation</h3>
+        <p>We discuss your organisation's context, identify the workflows where AI can help, and I give you a concrete suggestion with no obligation.</p>
+        <a href="https://calendar.app.google/nBgpxMxQivParBup8" target="_blank" rel="noopener" class="btn-cta">Book a free 1-hour consultation</a>
+        <p style="margin-top:20px;font-size:13px;color:rgba(255,255,255,0.5);">Or write directly: <a href="mailto:tomer@libal.info" style="color:rgba(255,255,255,0.75);">tomer@libal.info</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>

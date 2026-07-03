@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Tomer Libal | AI for Your Business or Team</title>
+  <meta name="description" content="Your chatbot can automate more of your work than you think. Free one-hour consultation to identify what AI can do for your team today.">
+  <link href="assets/img/favicon.png" rel="icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700|Raleway:300,400,500,600,700,800|Poppins:300,400,500,600,700" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <style>
+    body { font-family: "Open Sans", sans-serif; color: #272829; }
+    h1,h2,h3,h4,h5,h6 { font-family: "Raleway", sans-serif; }
+    #main { padding-top: 0; }
+
+    .page-top { background: #f4f7fa; padding: 90px 0 40px; border-bottom: 1px solid #dde3ea; }
+    .back-link { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: #149ddd; text-decoration: none; margin-bottom: 18px; }
+    .back-link:hover { color: #0a7db5; }
+    .page-top h2 { font-size: 34px; font-weight: 800; color: #0f2c40; margin-bottom: 8px; line-height: 1.2; }
+    .page-top .lead { font-size: 15px; color: #5a6570; max-width: 580px; line-height: 1.65; margin-bottom: 0; }
+
+    .sec { padding: 56px 0; }
+    .sec.bg-light { background: #f8fafc; }
+    .sec-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.2px; color: #94a3b8; margin-bottom: 6px; }
+    .sec-h { font-size: 24px; font-weight: 800; color: #0f2c40; margin-bottom: 8px; }
+    .sec-sub { font-size: 14px; color: #5a6570; line-height: 1.65; max-width: 600px; margin-bottom: 32px; }
+
+    /* use-case cards */
+    .use-card { background: #fff; border: 1.5px solid #e2e8f0; border-radius: 12px; padding: 24px; height: 100%; }
+    .use-icon { font-size: 28px; color: #149ddd; margin-bottom: 14px; }
+    .use-card h4 { font-size: 16px; font-weight: 700; color: #0f2c40; margin-bottom: 8px; }
+    .use-before { font-size: 12.5px; color: #94a3b8; margin-bottom: 6px; font-style: italic; }
+    .use-after { font-size: 13px; color: #334155; line-height: 1.6; }
+    .use-result { margin-top: 14px; background: #eaf6ee; border-left: 3px solid #1e7e45; padding: 10px 14px; border-radius: 4px; font-size: 12.5px; color: #166534; line-height: 1.5; }
+
+    /* how it works */
+    .step-card { text-align: center; padding: 28px 20px; }
+    .step-num { width: 48px; height: 48px; border-radius: 50%; background: #0f2c40; color: #fff; font-size: 18px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; font-family: "Raleway", sans-serif; }
+    .step-card h4 { font-size: 15px; font-weight: 700; color: #0f2c40; margin-bottom: 8px; }
+    .step-card p { font-size: 13px; color: #5a6570; line-height: 1.65; }
+
+    /* CTA prominent */
+    .cta-sec { background: #0f2c40; padding: 70px 0; text-align: center; }
+    .cta-sec h3 { font-size: 28px; font-weight: 800; color: #fff; margin-bottom: 10px; }
+    .cta-sec .cta-note { font-size: 14px; color: rgba(255,255,255,0.55); margin-bottom: 28px; }
+    .cta-sec .cta-desc { font-size: 15px; color: rgba(255,255,255,0.8); max-width: 480px; margin: 0 auto 32px; line-height: 1.65; }
+    .btn-cta { display: inline-block; padding: 15px 42px; background: #149ddd; color: #fff; border-radius: 50px; font-size: 15px; font-weight: 700; text-decoration: none; transition: .2s; }
+    .btn-cta:hover { background: #0a7db5; color: #fff; }
+    .cta-free-note { margin-top: 14px; font-size: 12px; color: rgba(255,255,255,0.45); }
+
+    /* training note */
+    .training-note { background: #eef6fb; border: 1.5px solid #b6ddf2; border-radius: 12px; padding: 24px 28px; }
+    .training-note h4 { font-size: 16px; font-weight: 700; color: #0f2c40; margin-bottom: 8px; }
+    .training-note p { font-size: 13px; color: #475569; line-height: 1.65; margin-bottom: 0; }
+
+    @media (max-width: 768px) {
+      .page-top h2 { font-size: 26px; }
+      .use-card { margin-bottom: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <i class="bi bi-list mobile-nav-toggle d-lg-none"></i>
+
+  <header id="header" class="d-flex flex-column justify-content-center">
+    <nav id="navbar" class="navbar nav-menu" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html"><i class="bx bx-home"></i> <span>Home</span></a></li>
+        <li><a href="#examples" class="nav-link scrollto"><i class="bx bx-bulb"></i> <span>Examples</span></a></li>
+        <li><a href="#how" class="nav-link scrollto"><i class="bx bx-check-circle"></i> <span>How it works</span></a></li>
+        <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <div class="page-top">
+      <div class="container">
+        <a href="index.html" class="back-link"><i class="bi bi-arrow-left"></i> All visitors</a>
+        <h2>Your chatbot can do more than you think</h2>
+        <p class="lead">Most teams use AI to write emails or summarise text. That is a small fraction of what is possible. With the right approach, a standard chatbot can take over entire workflows you currently do manually: processing invoices, triaging inboxes, screening candidates. I help you find those workflows and set them up.</p>
+      </div>
+    </div>
+
+    <!-- EXAMPLES -->
+    <section id="examples" class="sec">
+      <div class="container">
+        <div class="sec-label">What becomes possible</div>
+        <div class="sec-h">Three problems your chatbot can already solve</div>
+        <p class="sec-sub">No custom software. No developers. Just a standard chatbot and the right method.</p>
+
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-12">
+            <div class="use-card">
+              <div class="use-icon"><i class="bi bi-receipt"></i></div>
+              <h4>Invoice processing</h4>
+              <div class="use-before">Currently: someone reads each invoice, extracts the amounts, dates, and suppliers, and enters them manually.</div>
+              <div class="use-after">The chatbot reads incoming invoices, extracts supplier, amount, due date, and payment reference, flags anomalies, and produces a payment schedule for you to approve before anything is processed.</div>
+              <div class="use-result">Result: a task that took hours takes minutes. You review and approve, not process.</div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-12">
+            <div class="use-card">
+              <div class="use-icon"><i class="bi bi-envelope-open"></i></div>
+              <h4>Email and inbox triage</h4>
+              <div class="use-before">Currently: your inbox is a mix of requests, updates, and noise. Finding and prioritising what matters takes time every morning.</div>
+              <div class="use-after">The chatbot reads your incoming messages, categorises them by type and urgency, drafts a priority list with one-line summaries, and flags anything that needs a response today.</div>
+              <div class="use-result">Result: you start each day with a clear picture. Nothing gets missed, nothing gets over-processed.</div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-12">
+            <div class="use-card">
+              <div class="use-icon"><i class="bi bi-people"></i></div>
+              <h4>Job application screening</h4>
+              <div class="use-before">Currently: reviewing a stack of CVs against a job description takes hours of reading and note-taking.</div>
+              <div class="use-after">The chatbot reads each CV against your job description, extracts the key criteria, and produces a structured comparison table for you to review. You decide who to interview. The AI does the reading.</div>
+              <div class="use-result">Result: screening 50 applications takes the same time as reading 5. The decision stays with you.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="sec bg-light">
+      <div class="container">
+        <div class="sec-label">How it works</div>
+        <div class="sec-h">Three steps, starting free</div>
+        <p class="sec-sub">No commitment required until you decide you want to go further.</p>
+        <div class="row g-0">
+          <div class="col-lg-4 col-md-12">
+            <div class="step-card">
+              <div class="step-num">1</div>
+              <h4>Free one-hour conversation</h4>
+              <p>We talk about your day-to-day work. I ask questions, you describe what takes the most time. Together we identify two or three workflows where AI can have an immediate impact.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-12">
+            <div class="step-card">
+              <div class="step-num">2</div>
+              <h4>I give you a concrete suggestion</h4>
+              <p>After the conversation, I send you a short written proposal: which workflow to tackle first, what the AI will do, what you will review, and what the result will look like. No obligation to proceed.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-12">
+            <div class="step-card">
+              <div class="step-num">3</div>
+              <h4>We build it or I train you to</h4>
+              <p>If you want to proceed, we can either set it up together in a short engagement, or I can run a half-day training session where your team builds the tool themselves and leaves with it working.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAINING NOTE -->
+    <section class="sec">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="training-note">
+              <h4>Also available: a team training course</h4>
+              <p>If you want your whole team to learn how to build these tools themselves, I run a structured 5-hour course where participants work on real problems from their own daily work and leave with a working AI tool. No prior AI experience required. Available in English.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="contact" class="cta-sec">
+      <div class="container">
+        <h3>Book your free one-hour conversation</h3>
+        <p class="cta-desc">We identify what AI can do for your team right now, using the tools you already have. No jargon, no pitch. Just a practical conversation about your work.</p>
+        <a href="https://calendar.app.google/nBgpxMxQivParBup8" target="_blank" rel="noopener" class="btn-cta">Book now, it is free</a>
+        <p style="margin-top:20px;font-size:13px;color:rgba(255,255,255,0.5);">Or write directly: <a href="mailto:tomer@libal.info" style="color:rgba(255,255,255,0.75);">tomer@libal.info</a></p>
+        <div class="cta-free-note">No preparation needed. Bring a description of a task you do repeatedly and wish you did not have to.</div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>

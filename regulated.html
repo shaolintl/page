@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Tomer Libal | AI for Regulated Organisations</title>
+  <meta name="description" content="AI training, transition management, and ready-made AI products for banks, funds, law firms, and consulting firms.">
+  <link href="assets/img/favicon.png" rel="icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700|Raleway:300,400,500,600,700,800|Poppins:300,400,500,600,700" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <style>
+    /* ---- shared sub-page styles ---- */
+    body { font-family: "Open Sans", sans-serif; color: #272829; }
+    h1,h2,h3,h4,h5,h6 { font-family: "Raleway", sans-serif; }
+    #main { padding-top: 0; }
+
+    .page-top { background: #f4f7fa; padding: 90px 0 40px; border-bottom: 1px solid #dde3ea; }
+    .back-link { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: #149ddd; text-decoration: none; margin-bottom: 18px; }
+    .back-link:hover { color: #0a7db5; }
+    .page-top h2 { font-size: 34px; font-weight: 800; color: #0f2c40; margin-bottom: 8px; line-height: 1.2; }
+    .page-top .lead { font-size: 15px; color: #5a6570; max-width: 580px; line-height: 1.65; margin-bottom: 0; }
+
+    .sec { padding: 56px 0; }
+    .sec.bg-light { background: #f8fafc; }
+    .sec-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.2px; color: #94a3b8; margin-bottom: 6px; }
+    .sec-h { font-size: 24px; font-weight: 800; color: #0f2c40; margin-bottom: 8px; }
+    .sec-sub { font-size: 14px; color: #5a6570; line-height: 1.65; max-width: 600px; margin-bottom: 32px; }
+
+    /* sector tabs */
+    .stabs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 26px; }
+    .stab { padding: 7px 20px; border-radius: 50px; border: 1.5px solid #c8d4de; font-size: 12.5px; font-weight: 600; cursor: pointer; background: #fff; color: #45505b; transition: .15s; font-family: "Open Sans", sans-serif; }
+    .stab.active { background: #0f2c40; color: #fff; border-color: #0f2c40; }
+    .stab:hover:not(.active) { border-color: #149ddd; color: #149ddd; }
+
+    /* example */
+    .ex-block { display: none; }
+    .ex-block.active { display: block; }
+    .ex-title { font-size: 17px; font-weight: 700; color: #0f2c40; margin-bottom: 20px; }
+    .ex-steps { display: flex; flex-direction: column; gap: 10px; }
+    .ex-step { display: flex; gap: 16px; align-items: flex-start; padding: 16px 20px; border-radius: 10px; border: 1px solid #e2e8f0; background: #f8fafc; }
+    .ex-step.agent { background: #eef6fb; border-color: #b6ddf2; }
+    .ex-step.checkpoint { background: #fef8f0; border-color: #f4d8a0; }
+    .ex-step.output { background: #eaf6ee; border-color: #86efac; }
+    .ex-num { flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: #0f2c40; color: #fff; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+    .ex-step.agent .ex-num { background: #149ddd; }
+    .ex-step.checkpoint .ex-num { background: #b45309; }
+    .ex-step.output .ex-num { background: #1e7e45; }
+    .ex-lbl { font-size: 9.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: #94a3b8; margin-bottom: 4px; }
+    .ex-step.agent .ex-lbl { color: #149ddd; }
+    .ex-step.checkpoint .ex-lbl { color: #b45309; }
+    .ex-step.output .ex-lbl { color: #1e7e45; }
+    .ex-text { font-size: 13.5px; color: #334155; line-height: 1.6; }
+
+    /* offers */
+    .offer-card { border-radius: 12px; padding: 26px 26px; height: 100%; }
+    .offer-card.training { background: #eef6fb; border: 1.5px solid #b6ddf2; }
+    .offer-card.transition { background: #fef8f0; border: 1.5px solid #f4d8a0; }
+    .offer-card.enidia { background: #eaf6ee; border: 1.5px solid #86efac; }
+    .offer-tag { font-size: 9.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; padding: 3px 11px; border-radius: 20px; display: inline-block; margin-bottom: 14px; }
+    .offer-card.training .offer-tag { background: #149ddd; color: #fff; }
+    .offer-card.transition .offer-tag { background: #b45309; color: #fff; }
+    .offer-card.enidia .offer-tag { background: #1e7e45; color: #fff; }
+    .offer-card h4 { font-size: 17px; font-weight: 700; color: #0f2c40; margin-bottom: 10px; }
+    .offer-card p { font-size: 13px; color: #475569; line-height: 1.65; margin-bottom: 14px; }
+    .offer-card ul { list-style: none; padding: 0; margin: 0; }
+    .offer-card ul li { font-size: 12.5px; color: #334155; padding: 3px 0 3px 18px; position: relative; line-height: 1.5; }
+    .offer-card ul li::before { content: "✓"; position: absolute; left: 0; color: #1e7e45; font-weight: 700; }
+    .course-row { display: flex; flex-direction: column; gap: 0; margin-top: 4px; }
+    .course-item { padding: 11px 0; border-bottom: 1px solid #c8dff0; }
+    .course-name { font-size: 12.5px; font-weight: 700; color: #0f2c40; margin-bottom: 3px; }
+    .course-dur { font-size: 10.5px; font-weight: 600; color: #149ddd; margin-left: 6px; }
+    .course-desc { font-size: 12px; color: #5a6570; line-height: 1.5; }
+
+    /* cta */
+    .cta-sec { background: #0f2c40; padding: 60px 0; text-align: center; }
+    .cta-sec h3 { font-size: 26px; font-weight: 800; color: #fff; margin-bottom: 10px; }
+    .cta-sec p { font-size: 14px; color: rgba(255,255,255,0.65); margin-bottom: 28px; max-width: 480px; margin-left: auto; margin-right: auto; line-height: 1.6; }
+    .btn-cta { display: inline-block; padding: 13px 36px; background: #149ddd; color: #fff; border-radius: 50px; font-size: 14px; font-weight: 700; text-decoration: none; transition: .2s; }
+    .btn-cta:hover { background: #0a7db5; color: #fff; }
+
+    /* creds strip */
+    .creds-strip { padding: 32px 0; border-top: 1px solid #e2e8f0; }
+    .cred-item { text-align: center; }
+    .cred-val { font-family: "Raleway", sans-serif; font-size: 22px; font-weight: 800; color: #0f2c40; }
+    .cred-lbl { font-size: 11px; color: #64748b; margin-top: 2px; line-height: 1.4; }
+
+    @media (max-width: 768px) {
+      .page-top h2 { font-size: 26px; }
+      .offer-card { margin-bottom: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <i class="bi bi-list mobile-nav-toggle d-lg-none"></i>
+
+  <header id="header" class="d-flex flex-column justify-content-center">
+    <nav id="navbar" class="navbar nav-menu" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html"><i class="bx bx-home"></i> <span>Home</span></a></li>
+        <li><a href="#example" class="nav-link scrollto"><i class="bx bx-bulb"></i> <span>Example</span></a></li>
+        <li><a href="#courses" class="nav-link scrollto"><i class="bx bx-book-open"></i> <span>Courses</span></a></li>
+        <li><a href="#offers" class="nav-link scrollto"><i class="bx bx-layer"></i> <span>Offers</span></a></li>
+        <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
+        <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- PAGE TOP -->
+    <div class="page-top">
+      <div class="container">
+        <a href="index.html" class="back-link"><i class="bi bi-arrow-left"></i> All visitors</a>
+        <h2>AI for regulated organisations</h2>
+        <p class="lead">Your teams are already using AI. The question is whether the outputs are reliable, cited, and defensible to a regulator, auditor, or senior partner. I help you get there, through training, a managed transition, or a ready-made product.</p>
+        <div class="stabs">
+          <button class="stab active" onclick="switchSector('bank', this)">Bank</button>
+          <button class="stab" onclick="switchSector('fund', this)">Fund administration</button>
+          <button class="stab" onclick="switchSector('law', this)">Law firm</button>
+          <button class="stab" onclick="switchSector('consulting', this)">Consulting</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- EXAMPLE -->
+    <section id="example" class="sec">
+      <div class="container">
+        <div class="sec-label">In action</div>
+        <div class="sec-h">What this looks like for your team</div>
+        <p class="sec-sub">A concrete workflow your team will recognise, built and run during the session or the engagement.</p>
+
+        <!-- BANK -->
+        <div class="ex-block active" id="ex-bank">
+          <div class="ex-title">AML structuring detection</div>
+          <div class="ex-steps">
+            <div class="ex-step">
+              <div class="ex-num">1</div>
+              <div>
+                <div class="ex-lbl">Input</div>
+                <div class="ex-text">A series of cash deposits, each below the identification threshold, that individually appear routine but collectively suggest a structuring pattern flagged for review.</div>
+              </div>
+            </div>
+            <div class="ex-step agent">
+              <div class="ex-num">2</div>
+              <div>
+                <div class="ex-lbl">Agent</div>
+                <div class="ex-text">Retrieves the applicable AML regulation, analyses the transaction pattern, drafts an internal assessment memo with every claim cited to its regulatory source, and produces a checklist of the review criteria applied.</div>
+              </div>
+            </div>
+            <div class="ex-step checkpoint">
+              <div class="ex-num">3</div>
+              <div>
+                <div class="ex-lbl">Human checkpoint</div>
+                <div class="ex-text">The compliance officer reviews the memo and every citation. No escalation or regulatory filing happens before a person has read and approved the output.</div>
+              </div>
+            </div>
+            <div class="ex-step output">
+              <div class="ex-num">4</div>
+              <div>
+                <div class="ex-lbl">Output</div>
+                <div class="ex-text">Documented assessment with full audit trail, ready for inspection. Every conclusion is traceable to its source. The human approval is on record.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FUND -->
+        <div class="ex-block" id="ex-fund">
+          <div class="ex-title">Regulatory survey pre-fill from prospectus</div>
+          <div class="ex-steps">
+            <div class="ex-step">
+              <div class="ex-num">1</div>
+              <div>
+                <div class="ex-lbl">Input</div>
+                <div class="ex-text">A fund prospectus and a regulatory survey form with fields covering investment policy, fund structure, portfolio managers, and targeted investors.</div>
+              </div>
+            </div>
+            <div class="ex-step agent">
+              <div class="ex-num">2</div>
+              <div>
+                <div class="ex-lbl">Agent</div>
+                <div class="ex-text">Reads the prospectus, locates the relevant section for each survey field, extracts the data, and pre-fills the form with every field cited to the exact prospectus passage it was drawn from.</div>
+              </div>
+            </div>
+            <div class="ex-step checkpoint">
+              <div class="ex-num">3</div>
+              <div>
+                <div class="ex-lbl">Human checkpoint</div>
+                <div class="ex-text">The fund administrator or legal counsel reviews each pre-filled field and its citation. No submission to the regulator happens before approval.</div>
+              </div>
+            </div>
+            <div class="ex-step output">
+              <div class="ex-num">4</div>
+              <div>
+                <div class="ex-lbl">Output</div>
+                <div class="ex-text">A pre-filled regulatory form with full traceability from every field back to the prospectus. Defensible, auditable, ready to submit.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- LAW -->
+        <div class="ex-block" id="ex-law">
+          <div class="ex-title">Contract and document review</div>
+          <div class="ex-steps">
+            <div class="ex-step">
+              <div class="ex-num">1</div>
+              <div>
+                <div class="ex-lbl">Input</div>
+                <div class="ex-text">A contract, LPA, or legal document requiring review for key clauses, obligations, missing provisions, or risk flags.</div>
+              </div>
+            </div>
+            <div class="ex-step agent">
+              <div class="ex-num">2</div>
+              <div>
+                <div class="ex-lbl">Agent</div>
+                <div class="ex-text">Retrieves and reads the document, maps each checklist item to the relevant clause, flags missing or unusual provisions, and drafts a cited review memo with every finding linked to the source passage and page.</div>
+              </div>
+            </div>
+            <div class="ex-step checkpoint">
+              <div class="ex-num">3</div>
+              <div>
+                <div class="ex-lbl">Human checkpoint</div>
+                <div class="ex-text">The lawyer reviews the memo and all citations. The agent output is a working draft. The lawyer's review is the professional act. Nothing goes to the client before that review.</div>
+              </div>
+            </div>
+            <div class="ex-step output">
+              <div class="ex-num">4</div>
+              <div>
+                <div class="ex-lbl">Output</div>
+                <div class="ex-text">A cited review memo with full chain of evidence. Every finding is traceable to its clause, passage, and page. Explainable to the client, to a counterparty, or to a regulator.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CONSULTING -->
+        <div class="ex-block" id="ex-consulting">
+          <div class="ex-title">Due diligence document review</div>
+          <div class="ex-steps">
+            <div class="ex-step">
+              <div class="ex-num">1</div>
+              <div>
+                <div class="ex-lbl">Input</div>
+                <div class="ex-text">A document set for a transaction, audit, or advisory engagement, requiring structured analysis across multiple sources.</div>
+              </div>
+            </div>
+            <div class="ex-step agent">
+              <div class="ex-num">2</div>
+              <div>
+                <div class="ex-lbl">Agent</div>
+                <div class="ex-text">Reads and cross-references the document set, identifies key findings, flags inconsistencies and risk factors, and produces a structured memo with every conclusion cited to the source document and page.</div>
+              </div>
+            </div>
+            <div class="ex-step checkpoint">
+              <div class="ex-num">3</div>
+              <div>
+                <div class="ex-lbl">Human checkpoint</div>
+                <div class="ex-text">The senior consultant or partner reviews the memo and all citations before any finding is included in a client deliverable.</div>
+              </div>
+            </div>
+            <div class="ex-step output">
+              <div class="ex-num">4</div>
+              <div>
+                <div class="ex-lbl">Output</div>
+                <div class="ex-text">A cited, auditable due diligence memo. Every finding is traceable. Every conclusion can be explained and defended in a client meeting or a regulatory review.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses" class="sec bg-light">
+      <div class="container">
+        <div class="sec-label">Training programmes</div>
+        <div class="sec-h">Three courses, one method</div>
+        <p class="sec-sub">All courses use nothing more than a standard chatbot. All include a certificate of completion and cover regulatory AI literacy obligations.</p>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-12">
+            <div style="background:#fff;border:1.5px solid #e2e8f0;border-top:4px solid #149ddd;border-radius:12px;padding:26px;height:100%;">
+              <div style="font-size:9.5px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#149ddd;margin-bottom:12px;">Flagship course</div>
+              <h4 style="font-size:17px;font-weight:700;color:#0f2c40;margin-bottom:6px;">Build it yourself</h4>
+              <div style="font-size:11px;color:#94a3b8;margin-bottom:14px;">5 hours instructor-led &middot; 4 hours self-study</div>
+              <p style="font-size:13px;color:#475569;line-height:1.65;margin-bottom:14px;">Participants work through the full four-pillar method on a sector-specific example they will recognise. By the end, each participant has built a working, auditable AI agent and leaves with it deployed. Certificate issued per participant.</p>
+              <ul style="list-style:none;padding:0;margin:0;">
+                <li style="font-size:12.5px;color:#334155;padding:3px 0 3px 18px;position:relative;"><span style="position:absolute;left:0;color:#1e7e45;font-weight:700;">✓</span> Available for banking, funds, legal, and general teams</li>
+                <li style="font-size:12.5px;color:#334155;padding:3px 0 3px 18px;position:relative;"><span style="position:absolute;left:0;color:#1e7e45;font-weight:700;">✓</span> Simulated sector data, no client data needed</li>
+                <li style="font-size:12.5px;color:#334155;padding:3px 0 3px 18px;position:relative;"><span style="position:absolute;left:0;color:#1e7e45;font-weight:700;">✓</span> No prior AI experience required</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-12">
+            <div style="background:#fff;border:1.5px solid #e2e8f0;border-top:4px solid #b45309;border-radius:12px;padding:26px;height:100%;">
+              <div style="font-size:9.5px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#b45309;margin-bottom:12px;">Workshop</div>
+              <h4 style="font-size:17px;font-weight:700;color:#0f2c40;margin-bottom:6px;">Build your own problem</h4>
+              <div style="font-size:11px;color:#94a3b8;margin-bottom:14px;">3 hours face-to-face</div>
+              <p style="font-size:13px;color:#475569;line-height:1.65;margin-bottom:14px;">Each participant brings a real task from their own daily work. The session is a supervised build: they identify the workflow, apply the four-pillar method, build the agent, and demonstrate it to the group. Any sector, any workflow.</p>
+              <ul style="list-style:none;padding:0;margin:0;">
+                <li style="font-size:12.5px;color:#334155;padding:3px 0 3px 18px;position:relative;"><span style="position:absolute;left:0;color:#1e7e45;font-weight:700;">✓</span> Works on the participant's own real problem</li>
+                <li style="font-size:12.5px;color:#334155;padding:3px 0 3px 18px;position:relative;"><span style="position:absolute;left:0;color:#1e7e45;font-weight:700;">✓</span> No prepared examples or simulated data</li>
+                <li style="font-size:12.5px;color:#334155;padding:3px 0 3px 18px;position:relative;"><span style="position:absolute;left:0;color:#1e7e45;font-weight:700;">✓</span> Recommended as a follow-on to the flagship course</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-12">
+            <div style="background:#fff;border:1.5px solid #e2e8f0;border-top:4px solid #1e7e45;border-radius:12px;padding:26px;height:100%;">
+              <div style="font-size:9.5px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#1e7e45;margin-bottom:12px;">AI for managers</div>
+              <h4 style="font-size:17px;font-weight:700;color:#0f2c40;margin-bottom:6px;">Understand without building</h4>
+              <div style="font-size:11px;color:#94a3b8;margin-bottom:14px;">5 hours face-to-face</div>
+              <p style="font-size:13px;color:#475569;line-height:1.65;margin-bottom:14px;">For senior staff and decision-makers. The same four pillars, viewed from a governance and evaluation perspective: what each type of AI tool can and cannot do, what to ask for, what to scrutinise, and what to approve. No building required.</p>
+              <ul style="list-style:none;padding:0;margin:0;">
+                <li style="font-size:12.5px;color:#334155;padding:3px 0 3px 18px;position:relative;"><span style="position:absolute;left:0;color:#1e7e45;font-weight:700;">✓</span> Designed for partners, heads of function, and C-suite</li>
+                <li style="font-size:12.5px;color:#334155;padding:3px 0 3px 18px;position:relative;"><span style="position:absolute;left:0;color:#1e7e45;font-weight:700;">✓</span> Covers what to demand from any AI vendor or internal team</li>
+                <li style="font-size:12.5px;color:#334155;padding:3px 0 3px 18px;position:relative;"><span style="position:absolute;left:0;color:#1e7e45;font-weight:700;">✓</span> Certificate of completion included</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFFERS -->
+    <section id="offers" class="sec bg-light">
+      <div class="container">
+        <div class="sec-label">How I can help</div>
+        <div class="sec-h">Three ways to work together</div>
+        <p class="sec-sub">Choose what fits your organisation. They can also be combined: training first, then a transition engagement, then Enidia for scale.</p>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-12">
+            <div class="offer-card training">
+              <span class="offer-tag">Training</span>
+              <h4>Your team builds it themselves</h4>
+              <p>Three courses available: a flagship where participants build the sector example shown above, a workshop where they build a tool for their own daily work, and a management course for decision-makers who need to understand AI without building it. See the courses section above for full details.</p>
+              <ul>
+                <li>All courses use a standard chatbot, no engineering required</li>
+                <li>Certificate of completion per participant</li>
+                <li>Covers regulatory AI literacy obligations</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-12">
+            <div class="offer-card transition">
+              <span class="offer-tag">Transition</span>
+              <h4>I come in and build it with you</h4>
+              <p>A defined engagement where I embed with your team, identify the highest-value workflows, build and deploy the AI tools alongside your people, and leave them able to run and extend everything independently.</p>
+              <ul>
+                <li>Scoped to a defined period and set of workflows</li>
+                <li>Hands-on with your team throughout</li>
+                <li>Documented outputs, no black boxes</li>
+                <li>Optional fractional continuation after handover</li>
+                <li>Starts with a free one-hour scoping call</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-12">
+            <div class="offer-card enidia">
+              <span class="offer-tag">Enidia AI</span>
+              <h4>A product your team uses from day one</h4>
+              <p>Enidia builds bespoke on-premise AI pipelines. No data leaves your organisation, no per-token costs, quality comparable to frontier models. Two products: Librarian (store, find, compare documents) and Associate (review and draft, verification-first).</p>
+              <ul>
+                <li>Runs on your infrastructure, not ours</li>
+                <li>Per-seat pricing, no token fees</li>
+                <li>Built for law firms, banks, and funds</li>
+                <li>Professional privilege and data sovereignty preserved</li>
+                <li>More at <a href="https://www.enidia.ai/" target="_blank" rel="noopener" style="color:#1e7e45;">enidia.ai</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="sec">
+      <div class="container">
+        <div class="sec-label">Credentials</div>
+        <div class="sec-h">Why this works</div>
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <p style="font-size:14px;color:#475569;line-height:1.75;margin-bottom:16px;">I bring two things that are rarely combined: 25 years of experience in software verification (TLA+, formal methods, CEA France) and deep practical knowledge of large language models, RAG, and AI agents at scale. The verification background is what makes the outputs trustworthy, not just impressive.</p>
+            <p style="font-size:14px;color:#475569;line-height:1.75;margin-bottom:0;">I have delivered AI training at the House of Training and Digital Learning Hub in Luxembourg, and held tenured and lecturer positions at the American University of Paris, University of Luxembourg, and École Polytechnique.</p>
+          </div>
+          <div class="col-lg-5">
+            <div class="row g-3">
+              <div class="col-6">
+                <div style="background:#f4f7fa;border-radius:10px;padding:18px;text-align:center;">
+                  <div class="cred-val">84%</div>
+                  <div class="cred-lbl">production time saved at a top-10 law firm</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div style="background:#f4f7fa;border-radius:10px;padding:18px;text-align:center;">
+                  <div class="cred-val">9.13/10</div>
+                  <div class="cred-lbl">learner satisfaction across 50+ courses</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div style="background:#f4f7fa;border-radius:10px;padding:18px;text-align:center;">
+                  <div class="cred-val">25 yrs</div>
+                  <div class="cred-lbl">in software verification and AI</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div style="background:#f4f7fa;border-radius:10px;padding:18px;text-align:center;">
+                  <div class="cred-val">3</div>
+                  <div class="cred-lbl">universities: AUP, ULux, École Polytechnique</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="contact" class="cta-sec">
+      <div class="container">
+        <h3>Start with a free one-hour conversation</h3>
+        <p>We discuss your context, identify where AI can have the most impact, and I give you a concrete suggestion with no obligation to proceed.</p>
+        <a href="https://calendar.app.google/nBgpxMxQivParBup8" target="_blank" rel="noopener" class="btn-cta">Book a free 1-hour consultation</a>
+        <p style="margin-top:20px;font-size:13px;color:rgba(255,255,255,0.5);">Or write directly: <a href="mailto:tomer@libal.info" style="color:rgba(255,255,255,0.75);">tomer@libal.info</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    function switchSector(id, btn) {
+      document.querySelectorAll('.ex-block').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.stab').forEach(el => el.classList.remove('active'));
+      document.getElementById('ex-' + id).classList.add('active');
+      btn.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
