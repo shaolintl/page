@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Tomer Libal | AI for Your Business or Team</title>
-  <meta name="description" content="Your chatbot can automate more of your work than you think. Free one-hour consultation to identify what AI can do for your team today.">
+  <meta name="description" content="Your chatbot can automate more of your work than you think. Free 30-minute call to identify what AI can do for your team today.">
   <link href="assets/img/favicon.png" rel="icon">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -100,6 +100,15 @@
     .mini-press .mp-src { font-family: "IBM Plex Mono", monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.5px; color: #149ddd; flex-shrink: 0; width: 170px; }
     .mini-press .mp-title { font-family: "IBM Plex Serif", Georgia, serif; font-size: 13px; color: #16232e; line-height: 1.4; }
     @media (max-width: 768px) { .mini-press a { flex-wrap: wrap; gap: 2px 14px; } .mini-press .mp-src { width: auto; } }
+
+    /* ---- stepped CTA ---- */
+    .cta-steps { display: flex; gap: 26px; max-width: 860px; margin: 6px auto 34px; text-align: left; }
+    .cta-step { flex: 1 1 0; border-top: 1px solid rgba(255,255,255,0.35); padding: 14px 2px 0; }
+    .cs-num { font-family: "IBM Plex Mono", monospace; font-size: 11px; font-weight: 500; color: #149ddd; margin-bottom: 8px; }
+    .cs-title { font-family: "IBM Plex Serif", Georgia, serif; font-size: 15px; font-weight: 600; color: #fff; margin-bottom: 4px; }
+    .cs-meta { font-family: "IBM Plex Mono", monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.6px; color: rgba(255,255,255,0.5); margin-bottom: 8px; }
+    .cs-text { font-size: 12.5px; color: rgba(255,255,255,0.65); line-height: 1.6; }
+    @media (max-width: 768px) { .cta-steps { flex-direction: column; gap: 18px; } }
   </style>
 </head>
 <body>
@@ -177,8 +186,8 @@
           <div class="col-lg-4 col-md-12">
             <div class="step-card">
               <div class="step-num">1</div>
-              <h4>Free one-hour conversation</h4>
-              <p>We talk about your day-to-day work. I ask questions, you describe what takes the most time. Together we identify two or three workflows where AI can have an immediate impact.</p>
+              <h4>Two free conversations</h4>
+              <p>A 30-minute call about your day-to-day work, then a free one-hour working session. I ask questions, you describe what takes the most time, and together we identify two or three workflows where AI can have an immediate impact.</p>
             </div>
           </div>
           <div class="col-lg-4 col-md-12">
@@ -239,9 +248,29 @@
     <!-- CTA -->
     <section id="contact" class="cta-sec">
       <div class="container">
-        <h3>Book your free one-hour conversation</h3>
-        <p class="cta-desc">We identify what AI can do for your team right now, using the tools you already have. No jargon, no pitch. Just a practical conversation about your work.</p>
-        <a href="https://calendar.app.google/nBgpxMxQivParBup8" target="_blank" rel="noopener" class="btn-cta">Book now, it is free</a>
+        <h3>Start with a 30-minute call</h3>
+        <p class="cta-desc">No jargon, no pitch. From first call to proposal in three steps, and the first two cost you nothing.</p>
+        <div class="cta-steps">
+          <div class="cta-step">
+            <div class="cs-num">01</div>
+            <div class="cs-title">Intro call</div>
+            <div class="cs-meta">30 min &middot; remote &middot; free</div>
+            <div class="cs-text">You describe your situation. I tell you honestly whether I can help, and what I would look at first.</div>
+          </div>
+          <div class="cta-step">
+            <div class="cs-num">02</div>
+            <div class="cs-title">Working session</div>
+            <div class="cs-meta">1 hour &middot; in person or remote &middot; free</div>
+            <div class="cs-text">We take one task you do repeatedly and work out what AI can take over, using the tools you already have.</div>
+          </div>
+          <div class="cta-step">
+            <div class="cs-num">03</div>
+            <div class="cs-title">Proposal</div>
+            <div class="cs-meta">Only if the session showed value</div>
+            <div class="cs-text">A defined scope, timeline, and price. No obligation at any earlier step.</div>
+          </div>
+        </div>
+        <a href="https://calendar.app.google/nBgpxMxQivParBup8" target="_blank" rel="noopener" class="btn-cta">Book a 30-minute call</a>
         <p style="margin-top:20px;font-size:13px;color:rgba(255,255,255,0.5);">Or write directly: <a href="mailto:tomer@libal.info" style="color:rgba(255,255,255,0.75);">tomer@libal.info</a></p>
         <div class="cta-free-note">No preparation needed. Bring a description of a task you do repeatedly and wish you did not have to.</div>
       </div>
