@@ -8,7 +8,7 @@
   <link href="assets/img/favicon.png" rel="icon">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700|Raleway:300,400,500,600,700,800|Poppins:300,400,500,600,700" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
@@ -62,6 +62,44 @@
       .page-top h2 { font-size: 26px; }
       .use-card { margin-bottom: 16px; }
     }
+
+    /* ---- refinement layer: IBM Plex, § eyebrows ---- */
+    body { font-family: "IBM Plex Sans", sans-serif; color: #16232e; }
+    h1,h2,h3,h4,h5,h6 { font-family: "IBM Plex Serif", Georgia, serif; }
+    #navbar a span { font-family: "IBM Plex Sans", sans-serif; }
+    .page-top h2 { font-family: "IBM Plex Serif", Georgia, serif; font-weight: 600; letter-spacing: -0.4px; }
+    .back-link { font-family: "IBM Plex Mono", monospace; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .sec-label { font-family: "IBM Plex Mono", monospace; font-weight: 500; letter-spacing: 1px; color: #6b7f8f; }
+    .sec-label::before { content: "\00a7\00a0"; color: #149ddd; }
+    .sec-h { font-family: "IBM Plex Serif", Georgia, serif; font-weight: 600; letter-spacing: -0.2px; }
+    .use-card { border-radius: 8px; }
+    .use-card h4 { font-family: "IBM Plex Serif", Georgia, serif; font-weight: 600; }
+    .use-before { font-family: "IBM Plex Mono", monospace; font-size: 11px; font-style: normal; }
+    .use-result { font-weight: 500; }
+    .step-num { font-family: "IBM Plex Mono", monospace; border-radius: 10px; font-weight: 600; }
+    .step-card h4 { font-family: "IBM Plex Serif", Georgia, serif; font-weight: 600; }
+    .training-note { border-radius: 8px; }
+    .training-note h4 { font-family: "IBM Plex Serif", Georgia, serif; font-weight: 600; }
+    .cta-sec h3 { font-family: "IBM Plex Serif", Georgia, serif; font-weight: 600; }
+    .btn-cta { border-radius: 6px; font-weight: 600; }
+    @media (prefers-reduced-motion: reduce) { .btn-cta, .back-link { transition: none; } }
+
+    /* ---- document treatment: hairline rules instead of boxes ---- */
+    .use-card { background: transparent; border: 0; border-top: 1px solid #8fa5b5; border-radius: 0; padding: 20px 4px 0; }
+    .use-eyebrow { font-family: "IBM Plex Mono", monospace; font-size: 10px; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; color: #149ddd; margin-bottom: 12px; }
+    .use-result { background: transparent; padding: 2px 0 2px 12px; border-radius: 0; }
+
+    .step-card { text-align: left; border-top: 1px solid #8fa5b5; padding: 20px 4px 0; }
+    .step-num { background: transparent; color: #149ddd; width: auto; height: auto; display: block; margin: 0 0 10px; font-size: 22px; font-weight: 600; }
+
+    .training-note { background: transparent; border: 1px solid #8fa5b5; border-radius: 0; }
+
+    .mini-press { border-top: 1px solid #8fa5b5; }
+    .mini-press a { display: flex; gap: 14px; align-items: baseline; padding: 10px 2px; border-bottom: 1px solid #d5dee6; text-decoration: none; }
+    .mini-press a:hover { background: #f2f8fc; }
+    .mini-press .mp-src { font-family: "IBM Plex Mono", monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.5px; color: #149ddd; flex-shrink: 0; width: 170px; }
+    .mini-press .mp-title { font-family: "IBM Plex Serif", Georgia, serif; font-size: 13px; color: #16232e; line-height: 1.4; }
+    @media (max-width: 768px) { .mini-press a { flex-wrap: wrap; gap: 2px 14px; } .mini-press .mp-src { width: auto; } }
   </style>
 </head>
 <body>
@@ -74,6 +112,7 @@
         <li><a href="index.html"><i class="bx bx-home"></i> <span>Home</span></a></li>
         <li><a href="#examples" class="nav-link scrollto"><i class="bx bx-bulb"></i> <span>Examples</span></a></li>
         <li><a href="#how" class="nav-link scrollto"><i class="bx bx-check-circle"></i> <span>How it works</span></a></li>
+        <li><a href="record.html"><i class="bx bx-file"></i> <span>Full record</span></a></li>
         <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
       </ul>
     </nav>
@@ -99,7 +138,7 @@
         <div class="row g-4">
           <div class="col-lg-4 col-md-12">
             <div class="use-card">
-              <div class="use-icon"><i class="bi bi-receipt"></i></div>
+              <div class="use-eyebrow">Accounting</div>
               <h4>Invoice processing</h4>
               <div class="use-before">Currently: someone reads each invoice, extracts the amounts, dates, and suppliers, and enters them manually.</div>
               <div class="use-after">The chatbot reads incoming invoices, extracts supplier, amount, due date, and payment reference, flags anomalies, and produces a payment schedule for you to approve before anything is processed.</div>
@@ -108,7 +147,7 @@
           </div>
           <div class="col-lg-4 col-md-12">
             <div class="use-card">
-              <div class="use-icon"><i class="bi bi-envelope-open"></i></div>
+              <div class="use-eyebrow">Daily communication</div>
               <h4>Email and inbox triage</h4>
               <div class="use-before">Currently: your inbox is a mix of requests, updates, and noise. Finding and prioritising what matters takes time every morning.</div>
               <div class="use-after">The chatbot reads your incoming messages, categorises them by type and urgency, drafts a priority list with one-line summaries, and flags anything that needs a response today.</div>
@@ -117,7 +156,7 @@
           </div>
           <div class="col-lg-4 col-md-12">
             <div class="use-card">
-              <div class="use-icon"><i class="bi bi-people"></i></div>
+              <div class="use-eyebrow">Hiring</div>
               <h4>Job application screening</h4>
               <div class="use-before">Currently: reviewing a stack of CVs against a job description takes hours of reading and note-taking.</div>
               <div class="use-after">The chatbot reads each CV against your job description, extracts the key criteria, and produces a structured comparison table for you to review. You decide who to interview. The AI does the reading.</div>
@@ -170,6 +209,29 @@
               <p>If you want your whole team to learn how to build these tools themselves, I run a structured 5-hour course where participants work on real problems from their own daily work and leave with a working AI tool. No prior AI experience required. Available in English.</p>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEDIA -->
+    <section class="sec bg-light">
+      <div class="container">
+        <div class="sec-label">On record</div>
+        <div class="sec-h">Who I am, in the press</div>
+        <p class="sec-sub">A former tenured professor and AI company founder. Selected appearances below; the <a href="record.html" style="color:#149ddd;text-decoration:none;">full record</a> is one click away.</p>
+        <div class="mini-press">
+          <a href="https://play.rtl.lu/shows/en/the-elevator/episodes/r/3361837" target="_blank" rel="noopener">
+            <span class="mp-src">RTL &middot; The Elevator</span>
+            <span class="mp-title">Pitching my AI company, Enidia AI, on RTL's startup show</span>
+          </a>
+          <a href="https://www.researchluxembourg.org/en/in-conversation-with-our-sciencepreneurs-tomer-libal-enidia-ai/" target="_blank" rel="noopener">
+            <span class="mp-src">Research Luxembourg</span>
+            <span class="mp-title">In conversation with our sciencepreneurs</span>
+          </a>
+          <a href="https://www.siliconluxembourg.lu/roundtable-the-state-of-ai-2024/" target="_blank" rel="noopener">
+            <span class="mp-src">Silicon Luxembourg</span>
+            <span class="mp-title">The State of AI: expert for technical aspects of AI</span>
+          </a>
         </div>
       </div>
     </section>

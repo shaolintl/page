@@ -8,7 +8,7 @@
   <link href="assets/img/favicon.png" rel="icon">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700|Raleway:300,400,500,600,700,800|Poppins:300,400,500,600,700" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
@@ -93,6 +93,62 @@
       .page-top h2 { font-size: 26px; }
       .offer-card { margin-bottom: 16px; }
     }
+
+    /* ---- refinement layer: IBM Plex, § eyebrows, audit-trace styling ---- */
+    body { font-family: "IBM Plex Sans", sans-serif; color: #16232e; }
+    h1,h2,h3,h4,h5,h6 { font-family: "IBM Plex Serif", Georgia, serif; }
+    #navbar a span { font-family: "IBM Plex Sans", sans-serif; }
+    .page-top h2 { font-family: "IBM Plex Serif", Georgia, serif; font-weight: 600; letter-spacing: -0.4px; }
+    .back-link { font-family: "IBM Plex Mono", monospace; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .sec-label { font-family: "IBM Plex Mono", monospace; font-weight: 500; letter-spacing: 1px; color: #6b7f8f; }
+    .sec-label::before { content: "\00a7\00a0"; color: #149ddd; }
+    .sec-h { font-family: "IBM Plex Serif", Georgia, serif; font-weight: 600; letter-spacing: -0.2px; }
+    .ex-title { font-family: "IBM Plex Serif", Georgia, serif; font-weight: 600; }
+    .ex-step { border-radius: 6px; }
+    .ex-num { font-family: "IBM Plex Mono", monospace; border-radius: 6px; font-weight: 600; }
+    .ex-lbl { font-family: "IBM Plex Mono", monospace; font-weight: 600; }
+    .stab { border-radius: 6px; font-family: "IBM Plex Sans", sans-serif; }
+    .offer-card { border-radius: 8px; }
+    .offer-card h4 { font-family: "IBM Plex Serif", Georgia, serif; font-weight: 600; }
+    .offer-tag { font-family: "IBM Plex Mono", monospace; font-weight: 600; border-radius: 3px; }
+    .course-dur { font-family: "IBM Plex Mono", monospace; font-weight: 500; }
+    #courses .col-lg-4 > div { border-radius: 8px !important; }
+    #courses .col-lg-4 > div > div:first-child { font-family: "IBM Plex Mono", monospace !important; font-weight: 500 !important; }
+    #courses .col-lg-4 > div > div:nth-child(3) { font-family: "IBM Plex Mono", monospace !important; }
+    .cred-val { font-family: "IBM Plex Serif", Georgia, serif; font-weight: 700; }
+    .cred-lbl { font-family: "IBM Plex Mono", monospace; font-size: 10px; }
+    .cta-sec h3 { font-family: "IBM Plex Serif", Georgia, serif; font-weight: 600; }
+    .btn-cta { border-radius: 6px; font-weight: 600; }
+    @media (prefers-reduced-motion: reduce) { .stab, .btn-cta, .back-link { transition: none; } }
+
+    /* ---- document treatment: hairline rules instead of tinted boxes ---- */
+    .stabs { gap: 0; border-bottom: 1px solid #d5dee6; }
+    .stab, .stab.active { border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: transparent; padding: 8px 2px; margin-right: 22px; color: #5a6570; }
+    .stab.active { color: #0f2c40; border-bottom-color: #0f2c40; font-weight: 600; }
+    .stab:hover:not(.active) { color: #149ddd; border-bottom-color: #b6ddf2; }
+
+    .ex-steps { gap: 0; border-top: 1px solid #8fa5b5; }
+    .ex-step, .ex-step.agent, .ex-step.checkpoint, .ex-step.output { background: transparent; border: 0; border-bottom: 1px solid #d5dee6; border-radius: 0; padding: 18px 4px; }
+
+    .offer-card, .offer-card.training, .offer-card.transition, .offer-card.enidia { background: transparent; border: 0; border-top: 1px solid #8fa5b5; border-radius: 0; padding: 22px 4px 0; }
+    .offer-tag, .offer-card.training .offer-tag, .offer-card.transition .offer-tag, .offer-card.enidia .offer-tag { background: transparent; padding: 0; border-radius: 0; letter-spacing: 1px; }
+    .offer-card.training .offer-tag { color: #149ddd; }
+    .offer-card.transition .offer-tag { color: #b45309; }
+    .offer-card.enidia .offer-tag { color: #1e7e45; }
+    .course-item { border-bottom-color: #d5dee6; }
+
+    #courses .col-lg-4 > div { background: transparent !important; border: 0 !important; border-top: 1px solid #8fa5b5 !important; border-radius: 0 !important; padding: 20px 4px 0 !important; }
+    #courses .col-lg-4 > div > div:first-child { letter-spacing: 1px !important; }
+
+    #about .col-6 > div { background: transparent !important; border-radius: 0 !important; border-top: 1px solid #d5dee6; text-align: left !important; padding: 14px 4px 0 !important; }
+
+    .mini-press { margin-top: 22px; border-top: 1px solid #8fa5b5; }
+    .mini-press-label { font-family: "IBM Plex Mono", monospace; font-size: 10px; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; color: #6b7f8f; padding: 12px 2px 8px; }
+    .mini-press a { display: flex; gap: 14px; align-items: baseline; padding: 8px 2px; border-bottom: 1px solid #d5dee6; text-decoration: none; }
+    .mini-press a:hover { background: #f2f8fc; }
+    .mini-press .mp-src { font-family: "IBM Plex Mono", monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.5px; color: #149ddd; flex-shrink: 0; width: 160px; }
+    .mini-press .mp-title { font-family: "IBM Plex Serif", Georgia, serif; font-size: 13px; color: #16232e; line-height: 1.4; }
+    @media (max-width: 768px) { .mini-press a { flex-wrap: wrap; gap: 2px 14px; } .mini-press .mp-src { width: auto; } }
   </style>
 </head>
 <body>
@@ -107,6 +163,7 @@
         <li><a href="#courses" class="nav-link scrollto"><i class="bx bx-book-open"></i> <span>Courses</span></a></li>
         <li><a href="#offers" class="nav-link scrollto"><i class="bx bx-layer"></i> <span>Offers</span></a></li>
         <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
+        <li><a href="record.html"><i class="bx bx-file"></i> <span>Full record</span></a></li>
         <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
       </ul>
     </nav>
@@ -389,6 +446,25 @@
           <div class="col-lg-7">
             <p style="font-size:14px;color:#475569;line-height:1.75;margin-bottom:16px;">I bring two things that are rarely combined: 25 years of experience in software verification (TLA+, formal methods, CEA France) and deep practical knowledge of large language models, RAG, and AI agents at scale. The verification background is what makes the outputs trustworthy, not just impressive.</p>
             <p style="font-size:14px;color:#475569;line-height:1.75;margin-bottom:0;">I have delivered AI training at the House of Training and Digital Learning Hub in Luxembourg, and held tenured and lecturer positions at the American University of Paris, University of Luxembourg, and École Polytechnique.</p>
+            <div class="mini-press">
+              <div class="mini-press-label">Selected media</div>
+              <a href="https://www.dlapiper.com/en/events/2024/09/international-ip-forum-2024" target="_blank" rel="noopener">
+                <span class="mp-src">DLA Piper IP Forum</span>
+                <span class="mp-title">Invited speaker on digital transformation in law firms</span>
+              </a>
+              <a href="https://www.siliconluxembourg.lu/roundtable-the-state-of-ai-2024/" target="_blank" rel="noopener">
+                <span class="mp-src">Silicon Luxembourg</span>
+                <span class="mp-title">The State of AI, with Simmons &amp; Simmons: expert for technical aspects of AI</span>
+              </a>
+              <a href="https://thelegalwire.ai/has-the-hallucination-problem-been-solved/" target="_blank" rel="noopener">
+                <span class="mp-src">The Legal Wire</span>
+                <span class="mp-title">Has the hallucination problem been solved?</span>
+              </a>
+              <a href="record.html#media" style="border-bottom:none;">
+                <span class="mp-src">&rarr;</span>
+                <span class="mp-title" style="color:#149ddd;">All media and speaking</span>
+              </a>
+            </div>
           </div>
           <div class="col-lg-5">
             <div class="row g-3">

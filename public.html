@@ -8,7 +8,7 @@
   <link href="assets/img/favicon.png" rel="icon">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700|Raleway:300,400,500,600,700,800|Poppins:300,400,500,600,700" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
@@ -76,6 +76,55 @@
       .page-top h2 { font-size: 26px; }
       .offer-card { margin-bottom: 16px; }
     }
+
+    /* ---- refinement layer: IBM Plex, § eyebrows, audit-trace styling ---- */
+    body { font-family: "IBM Plex Sans", sans-serif; color: #16232e; }
+    h1,h2,h3,h4,h5,h6 { font-family: "IBM Plex Serif", Georgia, serif; }
+    #navbar a span { font-family: "IBM Plex Sans", sans-serif; }
+    .page-top h2 { font-family: "IBM Plex Serif", Georgia, serif; font-weight: 600; letter-spacing: -0.4px; }
+    .back-link { font-family: "IBM Plex Mono", monospace; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .sec-label { font-family: "IBM Plex Mono", monospace; font-weight: 500; letter-spacing: 1px; color: #6b7f8f; }
+    .sec-label::before { content: "\00a7\00a0"; color: #149ddd; }
+    .sec-h { font-family: "IBM Plex Serif", Georgia, serif; font-weight: 600; letter-spacing: -0.2px; }
+    .ex-title { font-family: "IBM Plex Serif", Georgia, serif; font-weight: 600; }
+    .ex-step { border-radius: 6px; }
+    .ex-num { font-family: "IBM Plex Mono", monospace; border-radius: 6px; font-weight: 600; }
+    .ex-lbl { font-family: "IBM Plex Mono", monospace; font-weight: 600; }
+    .offer-card { border-radius: 8px; }
+    .offer-card h4 { font-family: "IBM Plex Serif", Georgia, serif; font-weight: 600; }
+    .offer-tag { font-family: "IBM Plex Mono", monospace; font-weight: 600; border-radius: 3px; }
+    .course-dur { font-family: "IBM Plex Mono", monospace; font-weight: 500; }
+    #courses .col-lg-4 > div { border-radius: 8px !important; }
+    #courses .col-lg-4 > div > div:first-child { font-family: "IBM Plex Mono", monospace !important; font-weight: 500 !important; }
+    #courses .col-lg-4 > div > div:nth-child(3) { font-family: "IBM Plex Mono", monospace !important; }
+    .cred-val { font-family: "IBM Plex Serif", Georgia, serif; font-weight: 700; }
+    .cred-lbl { font-family: "IBM Plex Mono", monospace; font-size: 10px; }
+    .cta-sec h3 { font-family: "IBM Plex Serif", Georgia, serif; font-weight: 600; }
+    .btn-cta { border-radius: 6px; font-weight: 600; }
+    @media (prefers-reduced-motion: reduce) { .btn-cta, .back-link { transition: none; } }
+
+    /* ---- document treatment: hairline rules instead of tinted boxes ---- */
+    .ex-steps { gap: 0; border-top: 1px solid #8fa5b5; }
+    .ex-step, .ex-step.agent, .ex-step.checkpoint, .ex-step.output { background: transparent; border: 0; border-bottom: 1px solid #d5dee6; border-radius: 0; padding: 18px 4px; }
+
+    .offer-card, .offer-card.training, .offer-card.transition { background: transparent; border: 0; border-top: 1px solid #8fa5b5; border-radius: 0; padding: 22px 4px 0; }
+    .offer-tag, .offer-card.training .offer-tag, .offer-card.transition .offer-tag { background: transparent; padding: 0; border-radius: 0; letter-spacing: 1px; }
+    .offer-card.training .offer-tag { color: #149ddd; }
+    .offer-card.transition .offer-tag { color: #b45309; }
+    .course-item { border-bottom-color: #d5dee6; }
+
+    #courses .col-lg-4 > div { background: transparent !important; border: 0 !important; border-top: 1px solid #8fa5b5 !important; border-radius: 0 !important; padding: 20px 4px 0 !important; }
+    #courses .col-lg-4 > div > div:first-child { letter-spacing: 1px !important; }
+
+    #about .col-6 > div { background: transparent !important; border-radius: 0 !important; border-top: 1px solid #d5dee6; text-align: left !important; padding: 14px 4px 0 !important; }
+
+    .mini-press { margin-top: 22px; border-top: 1px solid #8fa5b5; }
+    .mini-press-label { font-family: "IBM Plex Mono", monospace; font-size: 10px; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; color: #6b7f8f; padding: 12px 2px 8px; }
+    .mini-press a { display: flex; gap: 14px; align-items: baseline; padding: 8px 2px; border-bottom: 1px solid #d5dee6; text-decoration: none; }
+    .mini-press a:hover { background: #f2f8fc; }
+    .mini-press .mp-src { font-family: "IBM Plex Mono", monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.5px; color: #149ddd; flex-shrink: 0; width: 160px; }
+    .mini-press .mp-title { font-family: "IBM Plex Serif", Georgia, serif; font-size: 13px; color: #16232e; line-height: 1.4; }
+    @media (max-width: 768px) { .mini-press a { flex-wrap: wrap; gap: 2px 14px; } .mini-press .mp-src { width: auto; } }
   </style>
 </head>
 <body>
@@ -90,6 +139,7 @@
         <li><a href="#courses" class="nav-link scrollto"><i class="bx bx-book-open"></i> <span>Courses</span></a></li>
         <li><a href="#offers" class="nav-link scrollto"><i class="bx bx-layer"></i> <span>Offers</span></a></li>
         <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
+        <li><a href="record.html"><i class="bx bx-file"></i> <span>Full record</span></a></li>
         <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
       </ul>
     </nav>
@@ -242,6 +292,25 @@
           <div class="col-lg-7">
             <p style="font-size:14px;color:#475569;line-height:1.75;margin-bottom:16px;">I bring 25 years of experience in software verification and AI, including work with CEA France on formally verified operating systems for high-stakes environments. The same rigour that makes software safe is what makes AI outputs trustworthy and accountable.</p>
             <p style="font-size:14px;color:#475569;line-height:1.75;margin-bottom:0;">I have delivered AI training at the House of Training and Digital Learning Hub in Luxembourg, and held academic positions at the American University of Paris, University of Luxembourg, and École Polytechnique.</p>
+            <div class="mini-press">
+              <div class="mini-press-label">Selected media</div>
+              <a href="https://www.uni.lu/fstm-en/news/ai-legal-assistant-for-patent-law-launched-at-university-of-luxembourg/" target="_blank" rel="noopener">
+                <span class="mp-src">Uni Luxembourg</span>
+                <span class="mp-title">AI legal assistant for patent law launched at the University of Luxembourg</span>
+              </a>
+              <a href="https://science.lu/fr/lia-dans-le-systeme-juridique/comment-lintelligence-artificielle-transforme-le-systeme-juridique-un-entretien-avec-le-dr-tomer-libal-du-departement-dinformatique-luniversite-du-luxembourg" target="_blank" rel="noopener">
+                <span class="mp-src">science.lu</span>
+                <span class="mp-title">Comment l'intelligence artificielle transforme le syst&egrave;me juridique</span>
+              </a>
+              <a href="https://www.researchluxembourg.org/en/in-conversation-with-our-sciencepreneurs-tomer-libal-enidia-ai/" target="_blank" rel="noopener">
+                <span class="mp-src">Research Luxembourg</span>
+                <span class="mp-title">In conversation with our sciencepreneurs: supporting the legal profession with AI</span>
+              </a>
+              <a href="record.html#media" style="border-bottom:none;">
+                <span class="mp-src">&rarr;</span>
+                <span class="mp-title" style="color:#149ddd;">All media and speaking</span>
+              </a>
+            </div>
           </div>
           <div class="col-lg-5">
             <div class="row g-3">

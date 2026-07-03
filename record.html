@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Tomer Libal | Record, Media, and Speaking</title>
+  <meta name="description" content="Career record, research standing, media appearances, and speaking engagements of Tomer Libal, Ph.D.">
+  <link href="assets/img/favicon.png" rel="icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <style>
+    body { font-family: "IBM Plex Sans", sans-serif; color: #16232e; }
+    h1,h2,h3,h4,h5,h6 { font-family: "IBM Plex Serif", Georgia, serif; }
+    #navbar a span { font-family: "IBM Plex Sans", sans-serif; }
+    #main { padding-top: 0; }
+
+    .page-top { background: #f4f7fa; padding: 90px 0 40px; border-bottom: 1px solid #dde3ea; }
+    .back-link { display: inline-flex; align-items: center; gap: 5px; font-family: "IBM Plex Mono", monospace; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.5px; color: #149ddd; text-decoration: none; margin-bottom: 18px; }
+    .back-link:hover { color: #0a7db5; }
+    .page-top h2 { font-family: "IBM Plex Serif", Georgia, serif; font-size: 34px; font-weight: 600; letter-spacing: -0.4px; color: #0f2c40; margin-bottom: 8px; line-height: 1.2; }
+    .page-top .lead { font-size: 15px; color: #5a6570; max-width: 580px; line-height: 1.65; margin-bottom: 0; }
+
+    .sec { padding: 56px 0; }
+    .sec.bg-light { background: #f8fafc; }
+    .sec-label { font-family: "IBM Plex Mono", monospace; font-size: 10px; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; color: #6b7f8f; margin-bottom: 6px; }
+    .sec-label::before { content: "\00a7\00a0"; color: #149ddd; }
+    .sec-h { font-family: "IBM Plex Serif", Georgia, serif; font-size: 24px; font-weight: 600; letter-spacing: -0.2px; color: #0f2c40; margin-bottom: 8px; }
+    .sec-sub { font-size: 14px; color: #5a6570; line-height: 1.65; max-width: 620px; margin-bottom: 36px; }
+
+    .rec-col-title { font-family: "IBM Plex Mono", monospace; font-size: 10.5px; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; color: #149ddd; border-top: 1px solid #8fa5b5; padding: 14px 2px 0; margin-bottom: 16px; }
+    .rec-item { padding: 0 2px 18px; }
+    .rec-item h4 { font-family: "IBM Plex Serif", Georgia, serif; font-size: 14.5px; font-weight: 600; color: #0f2c40; margin-bottom: 2px; }
+    .rec-item .rec-dates { font-family: "IBM Plex Mono", monospace; font-size: 10.5px; color: #6b7f8f; margin-bottom: 4px; }
+    .rec-item .rec-org { font-size: 12px; color: #5a6570; font-style: italic; margin-bottom: 6px; }
+    .rec-item ul { list-style: none; padding: 0; margin: 0; }
+    .rec-item ul li { font-size: 12.5px; color: #334155; line-height: 1.55; padding: 2px 0 2px 14px; position: relative; }
+    .rec-item ul li::before { content: "\2013"; position: absolute; left: 0; color: #94a3b8; }
+    .rec-item a { color: #149ddd; text-decoration: none; }
+
+    .stand-row { display: flex; flex-wrap: wrap; border-top: 1px solid #8fa5b5; margin-top: 10px; }
+    .stand-item { flex: 1 1 200px; border-bottom: 1px solid #d5dee6; padding: 14px 24px 14px 2px; }
+    .stand-val { font-family: "IBM Plex Serif", Georgia, serif; font-size: 20px; font-weight: 700; color: #0f2c40; }
+    .stand-lbl { font-family: "IBM Plex Mono", monospace; font-size: 10px; color: #5a6570; margin-top: 3px; line-height: 1.5; }
+
+    .press-list { border-top: 1px solid #8fa5b5; }
+    .press-row { display: flex; align-items: baseline; gap: 18px; padding: 13px 2px; border-bottom: 1px solid #d5dee6; text-decoration: none; transition: background .15s; }
+    .press-row:hover { background: #f2f8fc; }
+    .press-src { font-family: "IBM Plex Mono", monospace; font-size: 10px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.5px; color: #149ddd; flex-shrink: 0; width: 190px; }
+    .press-title { font-family: "IBM Plex Serif", Georgia, serif; font-size: 13.5px; font-weight: 500; color: #16232e; flex: 1; line-height: 1.4; }
+    .press-row:hover .press-title { color: #0f2c40; }
+    .press-kind { font-family: "IBM Plex Mono", monospace; font-size: 10px; color: #94a3b8; flex-shrink: 0; }
+    @media (max-width: 768px) { .press-row { flex-wrap: wrap; gap: 4px 18px; } .press-src { width: auto; } }
+
+    .quote-item { border-top: 1px solid #8fa5b5; padding: 18px 2px 0; height: 100%; }
+    .quote-text { font-family: "IBM Plex Serif", Georgia, serif; font-size: 14px; font-style: italic; color: #334155; line-height: 1.6; margin-bottom: 10px; }
+    .quote-src { font-family: "IBM Plex Mono", monospace; font-size: 10px; color: #6b7f8f; line-height: 1.5; }
+
+    .cta-sec { background: #0f2c40; padding: 60px 0; text-align: center; }
+    .cta-sec h3 { font-family: "IBM Plex Serif", Georgia, serif; font-size: 26px; font-weight: 600; color: #fff; margin-bottom: 10px; }
+    .cta-sec p { font-size: 14px; color: rgba(255,255,255,0.65); margin-bottom: 28px; max-width: 480px; margin-left: auto; margin-right: auto; line-height: 1.6; }
+    .btn-cta { display: inline-block; padding: 13px 36px; background: #149ddd; color: #fff; border-radius: 6px; font-size: 14px; font-weight: 600; text-decoration: none; transition: .2s; }
+    .btn-cta:hover { background: #0a7db5; color: #fff; }
+
+    @media (max-width: 768px) { .page-top h2 { font-size: 26px; } }
+    @media (prefers-reduced-motion: reduce) { .press-row, .btn-cta, .back-link { transition: none; } }
+  </style>
+</head>
+<body>
+
+  <i class="bi bi-list mobile-nav-toggle d-lg-none"></i>
+
+  <header id="header" class="d-flex flex-column justify-content-center">
+    <nav id="navbar" class="navbar nav-menu" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html"><i class="bx bx-home"></i> <span>Home</span></a></li>
+        <li><a href="#record" class="nav-link scrollto"><i class="bx bx-file"></i> <span>Record</span></a></li>
+        <li><a href="#media" class="nav-link scrollto"><i class="bx bx-news"></i> <span>Media</span></a></li>
+        <li><a href="#voices" class="nav-link scrollto"><i class="bx bx-message-rounded-dots"></i> <span>Voices</span></a></li>
+        <li><a href="mailto:tomer@libal.info"><i class="bx bx-envelope"></i> <span>tomer@libal.info</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <div class="page-top">
+      <div class="container">
+        <a href="index.html" class="back-link"><i class="bi bi-arrow-left"></i> All visitors</a>
+        <h2>The record</h2>
+        <p class="lead">Twenty-five years across research, industry, and the classroom. The rare combination behind everything I offer: formal software verification and modern AI, each practised at the highest level, and a career spent teaching both.</p>
+      </div>
+    </div>
+
+    <!-- RECORD -->
+    <section id="record" class="sec">
+      <div class="container">
+        <div class="sec-label">Record</div>
+        <div class="sec-h">Career</div>
+
+        <div class="row g-4" style="margin-top:8px;">
+          <div class="col-lg-4 col-md-12">
+            <div class="rec-col-title">Now</div>
+            <div class="rec-item">
+              <h4>AI trainer</h4>
+              <div class="rec-dates">2016 &ndash; present</div>
+              <div class="rec-org">Digital Learning Hub, House of Training, and private organisations, Luxembourg</div>
+              <ul>
+                <li>AI literacy and adoption programmes for professional and public sector teams, with documented outcomes</li>
+                <li>9.13/10 learner satisfaction, 4.0/4 trainer rating</li>
+              </ul>
+            </div>
+            <div class="rec-item">
+              <h4>AI transition manager and fractional AI officer</h4>
+              <div class="rec-dates">2025 &ndash; present</div>
+              <div class="rec-org">Independent, Luxembourg and beyond</div>
+              <ul>
+                <li>Defined engagements that solve an AI problem end to end and leave the team independent</li>
+              </ul>
+            </div>
+            <div class="rec-item">
+              <h4>Co-founder and CEO</h4>
+              <div class="rec-dates">2023 &ndash; present</div>
+              <div class="rec-org"><a href="https://www.enidia.ai/" target="_blank" rel="noopener">Enidia AI</a>, Luxembourg</div>
+              <ul>
+                <li>Verification-first, on-premise AI for regulated industries</li>
+                <li>Clients include a top-10 international law firm; production document review cut from about 25 hours to about 4</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-12">
+            <div class="rec-col-title">Research and academia</div>
+            <div class="rec-item">
+              <h4>Assistant professor, tenured</h4>
+              <div class="rec-dates">2016 &ndash; 2024</div>
+              <div class="rec-org">The American University of Paris</div>
+              <ul>
+                <li>Designed and launched the university's first Data Science programme, modelled on UC Berkeley</li>
+                <li>Taught 40+ courses across computer science, mathematics, statistics, and AI ethics</li>
+              </ul>
+            </div>
+            <div class="rec-item">
+              <h4>Principal investigator</h4>
+              <div class="rec-dates">2020 &ndash; 2025</div>
+              <div class="rec-org">University of Luxembourg</div>
+              <ul>
+                <li>Principal investigator of more than 600,000 euros in public funding, including an FNR CORE grant</li>
+                <li>Led the access-to-justice line: AI that helps lay users navigate the law</li>
+              </ul>
+            </div>
+            <div class="rec-item">
+              <h4>Postdoctoral researcher</h4>
+              <div class="rec-dates">2012 &ndash; 2016</div>
+              <div class="rec-org">Microsoft Research &ndash; Inria Joint Centre, Paris</div>
+              <ul>
+                <li>Software verification and proof assistants, in the teams of Leslie Lamport and Dale Miller</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-12">
+            <div class="rec-col-title">Earlier industry and education</div>
+            <div class="rec-item">
+              <h4>Programming team lead</h4>
+              <div class="rec-dates">2001 &ndash; 2006</div>
+              <div class="rec-org">Quigo Technologies, New York</div>
+              <ul>
+                <li>R&amp;D lead at an AI-driven advertising startup, acquired by AOL for about 360 million dollars</li>
+              </ul>
+            </div>
+            <div class="rec-item">
+              <h4>Ph.D. and M.Sc., computer science</h4>
+              <div class="rec-dates">2006 &ndash; 2012</div>
+              <div class="rec-org">Technical University of Vienna</div>
+            </div>
+            <div class="rec-item">
+              <h4>B.Sc., mathematics and computer science</h4>
+              <div class="rec-dates">1998 &ndash; 2001</div>
+              <div class="rec-org">Hebrew University of Jerusalem</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stand-row">
+          <div class="stand-item">
+            <div class="stand-val">36</div>
+            <div class="stand-lbl">peer-reviewed publications, with a best-paper award</div>
+          </div>
+          <div class="stand-item">
+            <div class="stand-val">402</div>
+            <div class="stand-lbl">citations &middot; h-index 12</div>
+          </div>
+          <div class="stand-item">
+            <div class="stand-val">&euro;600k+</div>
+            <div class="stand-lbl">public research funding as principal investigator</div>
+          </div>
+          <div class="stand-item">
+            <div class="stand-val">EU evaluator</div>
+            <div class="stand-lbl">Horizon and Marie Sk&#322;odowska-Curie Actions &middot; journal reviewer &middot; PhD examiner</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEDIA -->
+    <section id="media" class="sec bg-light">
+      <div class="container">
+        <div class="sec-label">Media and speaking</div>
+        <div class="sec-h">On record</div>
+        <p class="sec-sub">Selected press, interviews, and invited talks.</p>
+        <div class="press-list">
+          <a class="press-row" href="https://www.dlapiper.com/en/events/2024/09/international-ip-forum-2024" target="_blank" rel="noopener">
+            <span class="press-src">DLA Piper IP Forum</span>
+            <span class="press-title">Invited speaker on digital transformation in law firms</span>
+            <span class="press-kind">panel</span>
+          </a>
+          <a class="press-row" href="https://www.siliconluxembourg.lu/roundtable-the-state-of-ai-2024/" target="_blank" rel="noopener">
+            <span class="press-src">Silicon Luxembourg</span>
+            <span class="press-title">The State of AI, with Simmons &amp; Simmons: expert for technical aspects of AI</span>
+            <span class="press-kind">panel</span>
+          </a>
+          <a class="press-row" href="https://play.rtl.lu/shows/en/the-elevator/episodes/r/3361837" target="_blank" rel="noopener">
+            <span class="press-src">RTL &middot; The Elevator</span>
+            <span class="press-title">Pitching Enidia AI on RTL's startup show, episode 30</span>
+            <span class="press-kind">tv</span>
+          </a>
+          <a class="press-row" href="https://www.researchluxembourg.org/en/in-conversation-with-our-sciencepreneurs-tomer-libal-enidia-ai/" target="_blank" rel="noopener">
+            <span class="press-src">Research Luxembourg</span>
+            <span class="press-title">In conversation with our sciencepreneurs: supporting the legal profession with AI</span>
+            <span class="press-kind">interview</span>
+          </a>
+          <a class="press-row" href="https://www.uni.lu/fstm-en/news/ai-legal-assistant-for-patent-law-launched-at-university-of-luxembourg/" target="_blank" rel="noopener">
+            <span class="press-src">University of Luxembourg</span>
+            <span class="press-title">AI legal assistant for patent law launched at the University of Luxembourg</span>
+            <span class="press-kind">news</span>
+          </a>
+          <a class="press-row" href="https://thelegalwire.ai/has-the-hallucination-problem-been-solved/" target="_blank" rel="noopener">
+            <span class="press-src">The Legal Wire</span>
+            <span class="press-title">Has the hallucination problem been solved?</span>
+            <span class="press-kind">article</span>
+          </a>
+          <a class="press-row" href="https://science.lu/de/ki-im-rechtssystem/wie-kuenstliche-intelligenz-das-rechtssystem-veraendert-ein-gespraech-mit-dr-tomer-libal-von-der-universitaet-luxemburg" target="_blank" rel="noopener">
+            <span class="press-src">science.lu</span>
+            <span class="press-title">Wie K&uuml;nstliche Intelligenz das Rechtssystem ver&auml;ndert</span>
+            <span class="press-kind">de</span>
+          </a>
+          <a class="press-row" href="https://science.lu/fr/lia-dans-le-systeme-juridique/comment-lintelligence-artificielle-transforme-le-systeme-juridique-un-entretien-avec-le-dr-tomer-libal-du-departement-dinformatique-luniversite-du-luxembourg" target="_blank" rel="noopener">
+            <span class="press-src">science.lu</span>
+            <span class="press-title">Comment l'intelligence artificielle transforme le syst&egrave;me juridique</span>
+            <span class="press-kind">fr</span>
+          </a>
+          <a class="press-row" href="https://science.lu/de/kunstliche-intelligenz/der-eu-ai-act-motor-oder-bremse-fur-forschung-und-innovation" target="_blank" rel="noopener">
+            <span class="press-src">science.lu</span>
+            <span class="press-title">Der EU AI Act: Motor oder Bremse f&uuml;r Forschung und Innovation?</span>
+            <span class="press-kind">de</span>
+          </a>
+          <a class="press-row" href="https://www.wort.lu/wirtschaft/mobilitaet-der-zukunft-was-noch-fehlt-bis-autos-selbst-fahren/10400857.html" target="_blank" rel="noopener">
+            <span class="press-src">Luxemburger Wort</span>
+            <span class="press-title">Mobilit&auml;t der Zukunft: advising on symbolic AI in autonomous cars</span>
+            <span class="press-kind">de</span>
+          </a>
+          <a class="press-row" href="https://www.legaltech-talk.com/ai-legal-assistant-for-patent-law-launched-at-the-university-of-luxembourg/" target="_blank" rel="noopener">
+            <span class="press-src">LegalTech Talk</span>
+            <span class="press-title">On the release of the patent law legal assistant</span>
+            <span class="press-kind">article</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- VOICES -->
+    <section id="voices" class="sec">
+      <div class="container">
+        <div class="sec-label">In their words</div>
+        <div class="sec-h">From the classroom</div>
+        <p class="sec-sub">Learner feedback from courses at the Digital Learning Hub, Luxembourg.</p>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-12">
+            <div class="quote-item">
+              <div class="quote-text">The teacher was so knowledgeable, and I liked how the theory connected to real application.</div>
+              <div class="quote-src">AI Foundations: Math &amp; Python Essentials</div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-12">
+            <div class="quote-item">
+              <div class="quote-text">It was interactive and project based, and anyone could pick up the knowledge quickly and apply it straight away.</div>
+              <div class="quote-src">AI Foundations: Math &amp; Python Essentials</div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-12">
+            <div class="quote-item">
+              <div class="quote-text">I liked the smart way it was explained, especially the part about AI agents.</div>
+              <div class="quote-src">Mastering Prompt Engineering with Mistral</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="contact" class="cta-sec">
+      <div class="container">
+        <h3>Start with a free one-hour conversation</h3>
+        <p>We discuss your context, identify where AI can have the most impact, and I give you a concrete suggestion with no obligation to proceed.</p>
+        <a href="https://calendar.app.google/nBgpxMxQivParBup8" target="_blank" rel="noopener" class="btn-cta">Book a free 1-hour consultation</a>
+        <p style="margin-top:20px;font-size:13px;color:rgba(255,255,255,0.5);">Or write directly: <a href="mailto:tomer@libal.info" style="color:rgba(255,255,255,0.75);">tomer@libal.info</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>
